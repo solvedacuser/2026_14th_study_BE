@@ -42,3 +42,12 @@ springdoc:
     try-it-out-enabled: true
     persist-authorization: true
   show-actuator: true
+
+# 애플리케이션 설정
+app:
+  jwt:
+    secret: ${JWT_SECRET:likelion-backend-jwt-secret-key-for-local-development-please-change}
+    access-token-expiration-ms: ${JWT_ACCESS_TOKEN_EXPIRATION_MS:900000}
+    refresh-token-expiration-ms: ${JWT_REFRESH_TOKEN_EXPIRATION_MS:1209600000}
+  cors:
+    allowed-origin: ${CORS_ALLOWED_ORIGIN:http://localhost:3000}
